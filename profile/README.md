@@ -26,6 +26,4 @@ Check out the repositories side by side and run `infrastructure/scripts/local/up
 ## Conventions
 
 - Every repository is created with `internal-ci/scripts/new-repo.sh` from `internal-template` (baseline: CODEOWNERS, Dependabot, gitleaks).
-- Releases: `infrastructure/scripts/release.sh <product> <major|minor|patch>`; each product has a changelog entry per version.
-- The usage examples in the READMEs of the shared repositories always show the latest release: after a release a pull
-  request updates them (workflow `readme-version`).
+- Releases: libraries and charts with the Release button (Actions > `release`: a pull request changes the changelog, versions and README examples, merging it releases); apps with `infrastructure/scripts/release.sh`. Notes go under `## [Unreleased]`.
