@@ -15,7 +15,7 @@ identity provider for all apps. Local entry point: <http://portal.localhost:9000
 | [`shared-java-libs`](https://github.com/javanix-portal/shared-java-libs) | library | `identity`, `web`, `testkit` (Maven, GitHub Pages). |
 | [`shared-helm-charts`](https://github.com/javanix-portal/shared-helm-charts) | library | `portal-lib`, the library chart of every app (OCI, GHCR). |
 | [`internal-ci`](https://github.com/javanix-portal/internal-ci) | tooling | Reusable CI workflows (`app-ci`, releases, gitleaks), `scripts/ci/`, `new-repo.sh`. |
-| [`internal-template`](https://github.com/javanix-portal/internal-template) | tooling | Template repository: CODEOWNERS, Renovate config, gitleaks caller. |
+| [`internal-template`](https://github.com/javanix-portal/internal-template) | tooling | Template repository: CODEOWNERS, Dependabot, gitleaks caller. |
 | [`ui-widgets`](https://github.com/javanix-portal/ui-widgets) | library | `@javanix-portal/widgets`: the shared UI shell and components (GitHub Packages). |
 
 ## Run it locally
@@ -25,5 +25,5 @@ Check out the repositories side by side and run `infrastructure/scripts/local/up
 
 ## Conventions
 
-- Every repository is created with `internal-ci/scripts/new-repo.sh` from `internal-template` (baseline: CODEOWNERS, Renovate, gitleaks).
+- Every repository is created with `internal-ci/scripts/new-repo.sh` from `internal-template` (baseline: CODEOWNERS, Dependabot, gitleaks).
 - Releases: every repository has the Release button (Actions > `release`: a pull request changes the changelog, versions and README examples, merging it releases); apps and `ui-widgets` the same way. Notes go under `## [Unreleased]`.
