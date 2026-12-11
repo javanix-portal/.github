@@ -26,4 +26,4 @@ Check out the repositories side by side and run `infrastructure/scripts/local/up
 ## Conventions
 
 - Every repository is created with `internal-ci/scripts/new-repo.sh` from `internal-template` (baseline: CODEOWNERS, Dependabot, gitleaks).
-- Releases: libraries and charts with the Release button (Actions > `release`: a pull request changes the changelog, versions and README examples, merging it releases); apps with `infrastructure/scripts/release.sh`. Notes go under `## [Unreleased]`.
+- Releases: every repository has the Release button (Actions > `release`: a pull request changes the changelog, versions and README examples, merging it releases); apps and `ui-widgets` the same way. Notes go under `## [Unreleased]`.
