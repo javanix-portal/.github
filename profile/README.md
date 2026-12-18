@@ -27,3 +27,6 @@ Check out the repositories side by side and run `infrastructure/scripts/local/up
 
 - Every repository is created with `internal-ci/scripts/new-repo.sh` from `internal-template` (baseline: CODEOWNERS, Dependabot, gitleaks).
 - Releases: every repository has the Release button (Actions > `release`: a pull request changes the changelog, versions and README examples, merging it releases); apps and `ui-widgets` the same way. Notes go under `## [Unreleased]`.
+
+Shared architecture, application contracts and development/build standards:
+[infrastructure documentation](https://github.com/javanix-portal/infrastructure/blob/main/docs/README.md).
