@@ -12,6 +12,7 @@ identity provider for all apps. Local entry point: <http://portal.localhost:9000
 | [`service-rwx`](https://github.com/javanix-portal/service-rwx) | app | RWX: books, movies, reminders (offline-first PWA). `http://rwx.localhost:9000` |
 | [`service-skills`](https://github.com/javanix-portal/service-skills) | app | Skill Tree: personal development tree. `http://skills.localhost:9000` |
 | [`service-pinmap`](https://github.com/javanix-portal/service-pinmap) | app | Pin-map: a travel graph on a map. `http://pinmap.localhost:9000` |
+| [`service-blog`](https://github.com/javanix-portal/service-blog) | app | Blog: private and public Markdown posts. `http://blog.localhost:9000` |
 | [`shared-java-libs`](https://github.com/javanix-portal/shared-java-libs) | library | `identity`, `web`, `testkit` (Maven, GitHub Pages). |
 | [`shared-helm-charts`](https://github.com/javanix-portal/shared-helm-charts) | library | `portal-lib`, the library chart of every app (OCI, GHCR). |
 | [`internal-ci`](https://github.com/javanix-portal/internal-ci) | tooling | Reusable CI workflows (`app-ci`, releases, gitleaks), `scripts/ci/`, `new-repo.sh`. |
